@@ -19,3 +19,38 @@ body {
     margin: 0 auto;
 }
 
+header {
+    padding: 20px 0;
+    background-color: #161D33;
+    border-bottom: 1px solid #29324D;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+header h1 {
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 5px 9px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #F5F1FA;
+    font-size: 13px;
+    white-space: nowrap;
+}
