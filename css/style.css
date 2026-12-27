@@ -50,6 +50,8 @@ header .container {
 header h1 {
     font-size: 20px;
     white-space: nowrap;
+    font-family: var(--font-heading);
+    color: var(--lavender);
 }
 
 nav ul {
@@ -63,20 +65,31 @@ nav li {
 }
 
 nav a {
+    display: inline-block;
     text-decoration: none;
     color: var(--text);
     font-size: 13px;
     white-space: nowrap;
-    transition: color 0.3s ease;
+    padding: 7px 12px;
+    border-radius: 8px;
+    transition: color .3s ease, background-color .3s ease;
 }
 
 nav a:hover {
     color: var(--lavender);
+    background-color: var(--card);
 }
 
 #hero {
     text-align: left;
     grid-column: span 4;
+    border-top: 3px solid var(--lavender);
+}
+
+#hero em {
+    color: var(--pink);
+    font-style: normal;
+    font-weight: 700;
 }
 
 #hero .container {
@@ -94,11 +107,11 @@ nav a:hover {
     font-size: 52px;
     color: var(--lavender);
     margin-bottom: 15px;
+    line-height: 1.15;
 }
 
 #hero p {
     font-size: 16px;
-    color: var(--text);
     max-width: 450px;
 }
 
@@ -123,6 +136,7 @@ nav a:hover {
 #education {
     text-align: center;
     grid-column: span 2;
+    background-color: var(--accent-card);
 }
 
 #education h2 {
@@ -177,7 +191,7 @@ nav a:hover {
     border-radius: 10px;
     text-align: center;
     overflow-wrap: break-word;
-    transition: background-color 0.3s ease, border-color 0.3s ease;
+    transition: background-color .3s ease, border-color .3s ease;
 }
 
 .skill-card li:hover {
@@ -205,6 +219,7 @@ nav a:hover {
 #projects {
     text-align: center;
     grid-column: span 2;
+    background-color: var(--accent-card);
 }
 
 #projects h2 {
@@ -221,11 +236,13 @@ nav a:hover {
     color: var(--background);
     text-decoration: none;
     border-radius: 8px;
-    transition: background-color 0.3s ease;
+    transition: background-color .3s ease, transform .3s ease;
+    box-shadow: 0 4px 15px rgba(167, 139, 250, 0.2);
 }
 
 .project-button:hover {
     background-color: var(--pink);
+    transform: translateY(-3px);
 }
 
 #contact {
@@ -264,6 +281,7 @@ nav a:hover {
     background-color: var(--card);
     color: var(--text);
     font-family: var(--font-body);
+    transition: border-color .3s ease;
 }
 
 #contact textarea {
@@ -278,7 +296,8 @@ nav a:hover {
     color: var(--background);
     font-family: var(--font-body);
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: background-color .3s ease, transform .3s ease;
+    box-shadow: 0 4px 15px rgba(167, 139, 250, 0.2);
 }
 
 #contact a {
@@ -286,20 +305,27 @@ nav a:hover {
     color: var(--pink);
     text-decoration: none;
     margin: 8px;
-    transition: color 0.3s ease;
+    transition: color .3s ease, background-color .3s ease, border-color .3s ease;
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
 }
 
 #contact a:hover {
     color: var(--lavender);
+    background-color: var(--card);
+    border-color: var(--lavender);
 }
 
 #contact button:hover {
     background-color: var(--pink);
+    transform: translateY(-3px);
 }
 
 #contact input:focus,
 #contact textarea:focus {
     outline: 2px solid var(--lavender);
+    border-color: var(--lavender);
 }
 
 footer {
@@ -309,6 +335,12 @@ footer {
     text-align: center;
     color: var(--text);
     font-size: 13px;
+}
+
+footer p:first-child {
+    color: var(--lavender);
+    font-weight: 600;
+    margin-bottom: 5px;
 }
 
 .bento-board {
@@ -334,6 +366,19 @@ footer {
     border: 1px solid var(--border);
     border-radius: 20px;
     padding: 30px;
+    transition: transform .3s ease, border-color .3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.bento-board > section:hover {
+    transform: translateY(-5px);
+    border-color: var(--lavender);
+}
+
+.bento-board h2 {
+    font-family: var(--font-body);
+    font-weight: 700;
+    letter-spacing: 1.2px;
 }
 
 @media (max-width: 768px) {
@@ -343,13 +388,13 @@ footer {
         gap: 15px;
     }
 
-   #hero,
-#about,
-#education,
-#skills,
-#certificates,
-#projects,
-#contact {
+    #hero,
+    #about,
+    #education,
+    #skills,
+    #certificates,
+    #projects,
+    #contact {
     grid-column: 1 / -1;
 }
 
