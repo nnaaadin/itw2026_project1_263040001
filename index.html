@@ -3,14 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio pribadi Nadin, mahasiswa Teknik Informatika yang tertarik pada pengembangan web dan kreativitas digital.">
     <title>Nadin's Portfolio</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
   <header>
     <div class="container">
-        <h1>Nadin's Portfolio</h1>
+        <h1>N.</h1>
 
         <input type="checkbox" id="menu-toggle">
 
@@ -49,7 +51,7 @@
         </div>
 
                 <div class="hero-image">
-            <img src="img/profile.jpg" alt="profile picture">
+            <img src="img/ProfilePicture.jpg" alt="profile picture nadin">
         </div>
 
       </div>
@@ -99,22 +101,93 @@
 </section>
 
         <section id="certificates">
-            <div class="container">
-            <h2>CERTIFICATES</h2>
+    <div class="container">
+        <h2>CERTIFICATES</h2>
+
+        <div class="certificates-grid">
+
+            <div class="certificate-card">
+                <img src="img/SertifikatOlimpiade.jpg" alt="Sertifikat Olimpiade Biologi">
+                <h3>Olimpiade Biologi</h3>
+                <p>Perunggu</p>
             </div>
-        </section>
 
-      <section id="projects">
-        <div class="container">
-          <h2>PROJECTS</h2>
-          </div>
-        </section>
+            <div class="certificate-card">
+                <img src="img/SertifikatFlowchart.jpeg" alt="Sertifikat Proyek Flowchart">
+                <h3>Flowchart Project</h3>
+            </div>
 
-        <section id="contact">
-        <div class="container">
-          <h2>CONTACT ME</h2>
-          <p>Feel free to reach out if you have any questions or opportunities!</p>
-          <form aria-label="Formulir kontak">
+            <div class="certificate-card">
+                <img src="img/SertifikatMarchingBand.jpg" alt="Sertifikat Penghargaan Marching Band">
+                <h3>Marching Band</h3>
+            </div>
+
+            <div class="certificate-card">
+                <img src="img/SertifikatJasmaniMiliter.jpg" alt="Sertifikat Pendidikan Jasmani Militer">
+                <h3>Military Physical Education</h3>
+            </div>
+
+            <div class="certificate-card">
+                <img src="img/SertifikatPaduanSuara.jpeg" alt="Sertifikat Paduan Suara">
+                <h3>Choir</h3>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+       
+<section id="projects">
+    <div class="container">
+        <h2>PROJECTS</h2>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+                <a href="#project1-preview" class="project-preview">
+                    <img src="img/Project1.jpg" alt="PARTYNEXTDOOR Artist Profile Website">
+                </a>
+
+                <div class="project-info">
+                    <h3>PARTYNEXTDOOR Artist Profile</h3>
+                    <p>A music artist profile website featuring albums and music platforms.</p>
+                    <a href="#project1-preview">View Full Project</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <a href="#project2-preview" class="project-preview">
+                    <img src="img/Project2.png" alt="CSS Grid Real-World Examples">
+                </a>
+
+                <div class="project-info">
+                    <h3>CSS Grid Layout</h3>
+                    <p>Practical implementation of CSS Grid for page layouts and responsive cards.</p>
+                    <a href="#project2-preview">View Full Project</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <a href="#project3-preview" class="project-preview">
+                    <img src="img/Project3.png" alt="Flexbox Real-World Examples">
+                </a>
+
+                <div class="project-info">
+                    <h3>Flexbox Layout</h3>
+                    <p>Practical implementation of Flexbox for navigation and element alignment.</p>
+                    <a href="#project3-preview">View Full Project</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2>CONTACT ME</h2>
+        <p>Feel free to reach out if you have any questions or opportunities!</p>
+
+        <form action="mailto:Fauziyahnadin16@gmail.com" method="post" enctype="text/plain" aria-label="Formulir kontak">
             <label for="name">Name</label>
             <input type="text" id="name" name="name" autocomplete="name" required>
 
@@ -128,20 +201,42 @@
         </form>
 
         <a href="mailto:Fauziyahnadin16@gmail.com">Email</a>
-        
         <a href="https://github.com/nnaaadin" target="_blank" rel="noopener noreferrer">GitHub</a>
-        
         <a href="https://www.instagram.com/nnaaadin" target="_blank" rel="noopener noreferrer">Instagram</a>
-            </div>
-    </section>
-
     </div>
-  </main>
+</section>
 
-    <footer>
-      <p>Designed & built with curiosity.</p>
-      <p>&copy; 2026 Nadin's Portfolio. All rights reserved.</p>    
-    </footer>
+</div>
+</main>
+
+<!-- PROJECT PREVIEW -->
+<div id="project1-preview" class="project-preview-overlay">
+    <a href="#projects" class="preview-close">×</a>
+    <div class="preview-content">
+        <img src="img/project1full.jpg" alt="Full screenshot Project 1">
+    </div>
+</div>
+
+<div id="project2-preview" class="project-preview-overlay">
+    <a href="#projects" class="preview-close">×</a>
+    <div class="preview-content">
+        <img src="img/project2full.jpg" alt="Full screenshot Project 2">
+    </div>
+</div>
+
+<div id="project3-preview" class="project-preview-overlay">
+    <a href="#projects" class="preview-close">×</a>
+    <div class="preview-content">
+        <img src="img/project3full.jpg" alt="Full screenshot Project 3">
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>Nadin's Portfolio</p>
+        <p>&copy; 2026 Nadin. All rights reserved.</p>
+    </div>
+</footer>
 
 </body>
 </html>

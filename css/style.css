@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
 :root {
     --background: #111225;
     --surface: #191A35;
@@ -9,7 +9,6 @@
     --pink: #FF9CCB;
     --text: #F7F4FF;
     --font-body: 'DM Sans', sans-serif;
-    --font-heading: 'DM Serif Display', serif;
 }
 
 * {
@@ -38,6 +37,10 @@ body {
 header {
     padding: 20px 0;
     border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--background);
 }
 
 header .container {
@@ -48,10 +51,10 @@ header .container {
 }
 
 header h1 {
-    font-size: 20px;
-    white-space: nowrap;
-    font-family: var(--font-heading);
-    color: var(--lavender);
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    text-shadow: 0 0 12px rgba(167, 139, 250, 0.25);
 }
 
 nav ul {
@@ -113,20 +116,30 @@ nav a:hover {
 #hero .container {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 40px;
 }
 
 .hero-text {
     max-width: 550px;
-    animation: fadeIn 1s ease;
+    animation: fadeIn 1.8s ease;
+}
+
+.hero-image img {
+    display: block;
+    width: 290px;
+    height: 290px;
+    object-fit: cover;
+    object-position: 38% center;
+    border-radius: 50%;
+    border: 2px solid var(--border);
+    animation: fadeIn 1.8s ease;
 }
 
 #hero h2 {
-    font-family: var(--font-heading);
-    font-size: 52px;
-    color: var(--lavender);
-    margin-bottom: 15px;
+    font-size: 46px;
     line-height: 1.15;
+    letter-spacing: -1.5px;
 }
 
 #hero p {
@@ -134,15 +147,33 @@ nav a:hover {
     max-width: 450px;
 }
 
+.hero-text,
+.hero-image {
+    min-width: 0;
+}
+
+#hero .project-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+    background-color: var(--lavender);
+    color: var(--background);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(167, 139, 250, .2);
+    transition: background-color .3s ease, transform .3s ease;
+}
+
+#hero .project-button:hover {
+    background-color: var(--pink);
+    transform: translateY(-3px);
+}
+
 #about {
     text-align: center;
     grid-column: span 2;
-}
-
-#about h2 {
-    font-size: 28px;
-    color: var(--lavender);
-    margin-bottom: 20px;
 }
 
 #about p {
@@ -156,12 +187,6 @@ nav a:hover {
     text-align: center;
     grid-column: span 2;
     background-color: var(--accent-card);
-}
-
-#education h2 {
-    font-size: 28px;
-    color: var(--lavender);
-    margin-bottom: 20px;
 }
 
 #education p {
@@ -203,7 +228,8 @@ nav a:hover {
 }
 
 .skill-card li {
-    flex: 1 1 130px;
+    flex: 1 1 110px;
+    min-width: 0;
     background-color: var(--surface);
     padding: 12px;
     border: 1px solid var(--border);
@@ -218,21 +244,45 @@ nav a:hover {
     border-color: var(--lavender);
 }
 
-#skills h2 {
-    font-size: 28px;
-    color: var(--lavender);
-    margin-bottom: 25px;
-}
-
 #certificates {
     text-align: center;
     grid-column: span 1;
 }
 
-#certificates h2 {
-    font-size: 28px;
-    color: var(--lavender);
-    margin-bottom: 25px;
+.certificates-grid {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) var(--surface);
+}
+
+
+.certificate-card {
+    flex: 0 0 100%;
+    min-width: 0;
+    background-color: var(--accent-card);
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    scroll-snap-align: start;
+}
+
+.certificate-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.certificate-card h3 {
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+.certificate-card p {
+    margin-top: 5px;
 }
 
 #projects {
@@ -241,38 +291,72 @@ nav a:hover {
     background-color: var(--accent-card);
 }
 
-#projects h2 {
-    font-size: 28px;
-    color: var(--lavender);
-    margin-bottom: 25px;
+.projects-grid {
+    display: grid;
+    gap: 18px;
 }
 
-.project-button {
+.project-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 18px;
+    min-width: 0;
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    text-align: left;
+    transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--lavender);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .2);
+}
+
+
+.project-card img {
+    width: 200px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.project-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.project-info h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+    color: var(--text);
+}
+
+.project-info p {
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #C7C3D8;
+}
+
+.project-info a {
     display: inline-block;
-    margin-top: 25px;
-    padding: 12px 24px;
-    background-color: var(--lavender);
-    color: var(--background);
+    color: var(--pink);
     text-decoration: none;
-    border-radius: 8px;
-    transition: background-color .3s ease, transform .3s ease;
-    box-shadow: 0 4px 15px rgba(167, 139, 250, 0.2);
+    font-size: 13px;
+    font-weight: 700;
+    transition: color .3s ease;
 }
 
-.project-button:hover {
-    background-color: var(--pink);
-    transform: translateY(-3px);
+.project-info a:hover {
+    color: var(--lavender);
 }
 
 #contact {
     text-align: center;
     grid-column: span 2;
-}
-
-#contact h2 {
-    font-size: 28px;
-    color: var(--lavender);
-    margin-bottom: 20px;
 }
 
 #contact p {
@@ -347,6 +431,22 @@ nav a:hover {
     border-color: var(--lavender);
 }
 
+/* SECTION HEADINGS */
+#about h2, #education h2, #skills h2,
+#certificates h2, #projects h2, #contact h2 {
+    font-size: 28px;
+    color: var(--lavender);
+}
+
+#about h2, #education h2 {
+    margin-bottom: 20px;
+}
+
+#skills h2, #certificates h2,
+#projects h2, #contact h2 {
+    margin-bottom: 25px;
+}
+
 footer {
     padding: 20px 0;
     background-color: var(--surface);
@@ -363,10 +463,10 @@ footer p:first-child {
 }
 
 .bento-board {
-    width: 90%;
+    width: 94%;
     max-width: 1200px;
     margin: 50px auto;
-    padding: 25px;
+    padding: 12px;
     background-color: var(--surface);
     border: 1px solid var(--border);
     border-radius: 28px;
@@ -374,6 +474,7 @@ footer p:first-child {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
 }
+
 
 .bento-board .container {
     width: 100%;
@@ -385,8 +486,9 @@ footer p:first-child {
     border: 1px solid var(--border);
     border-radius: 20px;
     padding: 30px;
-    transition: transform .3s ease, border-color .3s ease;
+    transition: transform .2s ease-out, border-color .3s ease;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    min-width: 0;
 }
 
 .bento-board > section:hover {
@@ -403,12 +505,12 @@ footer p:first-child {
 @media (max-width: 768px) {
     .bento-board {
         grid-template-columns: 1fr;
-        padding: 15px;
+        padding: 12px;
         gap: 15px;
     }
 
-    header .container {
-        position: relative;
+    .bento-board > section {
+        padding: 20px;
     }
 
     .menu-icon {
@@ -440,17 +542,42 @@ footer p:first-child {
         grid-column: 1 / -1;
     }
 
+    #hero .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    #hero h2 {
+        font-size: clamp(28px, 8vw, 36px);
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: min(100%, 240px);
+        height: auto;
+        aspect-ratio: 1;
+        margin: 0 auto;
+    }
+
     .skills-grid {
         grid-template-columns: 1fr;
     }
 
-    #hero .container {
+    .project-card {
         flex-direction: column;
-        text-align: center;
+        align-items: stretch;
+        gap: 15px;
     }
 
-    #hero h2 {
-        font-size: 36px;
+    .project-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
     }
 }
 
@@ -462,4 +589,44 @@ footer p:first-child {
     to {
         opacity: 1;
     }
+}
+
+.project-preview-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    overflow-y: auto;
+    padding: 55px 20px 20px;
+    background-color: rgba(17, 18, 37, .95);
+}
+
+.project-preview-overlay:target {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.preview-content {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: transparent;
+}
+
+.preview-content img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+.preview-close {
+    position: fixed;
+    top: 10px;
+    right: 25px;
+    color: var(--text);
+    font-size: 32px;
+    text-decoration: none;
 }
