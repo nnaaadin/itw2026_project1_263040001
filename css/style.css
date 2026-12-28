@@ -60,6 +60,10 @@ nav ul {
     flex-wrap: wrap;
 }
 
+#menu-toggle {
+    display: none;
+}
+
 nav li {
     margin: 5px 9px;
 }
@@ -78,6 +82,20 @@ nav a {
 nav a:hover {
     color: var(--lavender);
     background-color: var(--card);
+}
+
+.menu-icon {
+    display: none;
+    cursor: pointer;
+}
+
+.menu-icon span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--lavender);
+    margin: 5px;
+    border-radius: 3px;
 }
 
 #hero {
@@ -100,6 +118,7 @@ nav a:hover {
 
 .hero-text {
     max-width: 550px;
+    animation: fadeIn 1s ease;
 }
 
 #hero h2 {
@@ -388,6 +407,29 @@ footer p:first-child {
         gap: 15px;
     }
 
+    header .container {
+        position: relative;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        width: 100%;
+    }
+
+    #menu-toggle:checked ~ nav {
+        display: block;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 15px;
+    }
+
     #hero,
     #about,
     #education,
@@ -395,8 +437,8 @@ footer p:first-child {
     #certificates,
     #projects,
     #contact {
-    grid-column: 1 / -1;
-}
+        grid-column: 1 / -1;
+    }
 
     .skills-grid {
         grid-template-columns: 1fr;
@@ -409,5 +451,15 @@ footer p:first-child {
 
     #hero h2 {
         font-size: 36px;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
     }
 }
