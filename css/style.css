@@ -186,7 +186,7 @@ nav a:hover {
 }
 
 #hero h1 {
-    font-size: 46px;
+    font-size: clamp(30px, 4vw, 46px);
     line-height: 1.15;
     letter-spacing: -1.5px;
 }
@@ -204,8 +204,9 @@ nav a:hover {
 
 .hero-image img {
     display: block;
-    width: 290px;
-    height: 290px;
+    width: clamp(200px, 26vw, 290px);
+    aspect-ratio: 1;
+    height: auto;
     object-fit: cover;
     object-position: 38% center;
     border: 2px solid var(--border);
@@ -460,7 +461,7 @@ nav a:hover {
 
 .project-info p {
     margin-bottom: 12px;
-    color: var(--text-muted);
+    color: var(--text);
     font-size: 14px;
 }
 
@@ -578,6 +579,11 @@ nav a:hover {
 #projects h2,
 #contact h2 {
     margin-bottom: 25px;
+}
+
+#certificates h2 {
+    font-size: clamp(17px, 2.2vw, 28px);
+    letter-spacing: 0;
 }
 
 /* --- 11. FOOTER --- */
@@ -703,10 +709,59 @@ footer p:first-child {
         margin: 0 auto;
     }
 
+   /* Education */
+
+    #education {
+        text-align: center;
+    }
+
+    #education h2 {
+        font-size: clamp(20px, 7vw, 28px);
+        text-align: center;
+    }
+
+    .education-info {
+        align-items: stretch;
+    }
+
+    .education-header {
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .education-header h3 {
+        text-align: left;
+    }
+
+    .education-info p {
+        width: 100%;
+        text-align: left;
+    }
+
     /* Skills */
 
+    #skills,
+    #skills .container,
+    .skills-grid,
+    .skill-card {
+        min-width: 0;
+        max-width: 100%;
+    }
+
     .skills-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .skill-card {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .skill-card li {
+        flex: 1 1 100%;
     }
 
     /* Projects */

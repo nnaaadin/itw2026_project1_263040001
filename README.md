@@ -98,12 +98,18 @@ Selama proses pengerjaan website, saya menghadapi beberapa kendala yang membutuh
 Beberapa kendala yang saya hadapi antara lain:
 
 1. **GitHub Pages:** Mengatasi kebingungan mengenai struktur repository dan penempatan `index.html` agar website dapat diakses melalui GitHub Pages.
-2. **Validasi HTML:** Mencoba menggunakan W3C Validator untuk memeriksa struktur HTML, tetapi mengalami kendala saat mengakses layanan tersebut. Saya kemudian mencari alternatif validator HTML.
+
+2. **Validasi HTML:** Mencoba menggunakan W3C Validator untuk memeriksa struktur HTML, tetapi mengalami kendala saat mengakses layanan tersebut sehingga belum berhasil melakukan validasi melalui layanan tersebut. Lalu mencoba dengan web lain (HTML: ValidateHTML & CSS: CSS Portal – CSS Validator).
+
 3. **Pengujian Lighthouse:** Melakukan evaluasi website menggunakan Lighthouse untuk memeriksa Performance, Accessibility, Best Practices, dan SEO pada tampilan desktop maupun mobile.
+
 4. **Perbaikan Accessibility:** Menemukan masalah kontras warna pada bagian Education melalui Lighthouse dan mencari penyesuaian warna agar teks lebih mudah dibaca.
+
 5. **Optimasi Performance:** Menemukan beberapa hal yang masih dapat ditingkatkan pada performa mobile, terutama ukuran gambar dan proses pemuatan halaman.
 
-Melalui proses ini, saya belajar untuk tidak hanya memperbaiki tampilan website, tetapi juga memahami penyebab kendala dan mengevaluasi hasil perbaikannya. Bantuan AI digunakan sebagai pendamping belajar dan pemecahan masalah, sementara proses pemeriksaan dan penyesuaian tetap dilakukan selama pengerjaan project.
+6. **Git Merge Conflict:** Mengalami konflik saat proses sinkronisasi perubahan antara repository lokal dan GitHub. Saya mempelajari status file Git seperti Modified, Untracked, Renamed, dan Added, serta mencoba menyelesaikan konflik agar perubahan file dan aset website tetap terjaga sebelum melanjutkan proses commit dan push.
+
+Melalui proses ini, saya belajar untuk tidak hanya memperbaiki tampilan website, tetapi juga memahami penyebab kendala dan mengevaluasi hasil perbaikannya. Bantuan AI digunakan sebagai pendamping belajar dan pemecahan masalah, sementara proses pemeriksaan dan penyesuaian tetap dilakukan selama pengerjaan project ini.
 
 ## Bonus
 
