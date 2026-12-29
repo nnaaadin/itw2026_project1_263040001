@@ -295,7 +295,7 @@ nav a:hover {
 
 .education-info p {
     font-size: 16px;
-    color: var(--lavender);
+    color: #B9A7FF;
     text-align: left;
 }
 
@@ -460,7 +460,7 @@ nav a:hover {
 
 .project-info p {
     margin-bottom: 12px;
-    color: #C7C3D8;
+    color: var(--text-muted);
     font-size: 14px;
 }
 
