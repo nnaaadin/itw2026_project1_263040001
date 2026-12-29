@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portofolio pribadi Nadin, mahasiswa Teknik Informatika yang tertarik pada pengembangan web dan kreativitas digital.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
     <title>Nadin's Portfolio</title>
     <link rel="icon" type="image/png" href="img/favicon.png">
     <link rel="stylesheet" href="css/style.css">
@@ -12,9 +15,9 @@
 <body>
   <header>
     <div class="container">
-        <h1>N.</h1>
+        <p class="logo">N.</p>
 
-        <input type="checkbox" id="menu-toggle">
+        <input type="checkbox" id="menu-toggle" aria-label="Buka atau tutup menu navigasi">
 
         <label for="menu-toggle" class="menu-icon">
             <span></span>
@@ -43,15 +46,15 @@
     <div class="container">
 
         <div class="hero-text">
-            <h2>Welcome To My Portfolio</h2>
+            <h1>Welcome To My Portfolio</h1>
 
-            <p>Hi, I'm <em>Nadin!</em> Turning ideas into websites, one line of code at a time.</p>
+            <p>Ta-da, <em>Nadin</em> here! Turning ideas into websites, one line of code at a time.</p>
 
             <a href="#projects" class="project-button">View My Projects</a>
         </div>
 
                 <div class="hero-image">
-            <img src="img/ProfilePicture.jpg" alt="profile picture nadin">
+            <img src="img/profilepicture.jpg" alt="Profil Nadin">
         </div>
 
       </div>
@@ -60,16 +63,21 @@
       <section id="about">
         <div class="container">
           <h2>ABOUT ME</h2>
-          <p>An Informatics Engineering student who loves turning creative ideas into digital experiences. Currently learning, building, and growing one project at a time.</p>
+          <p>Hi, aku Nadin! Mahasiswa Teknik Informatika Universitas Pasundan yang punya rasa ingin tahu tinggi dan senang mencoba hal-hal baru. Aku tertarik dengan dunia teknologi, khususnya pemrograman dan pengembangan web. I enjoy exploring creative ideas, taking on new challenges, and growing through every experience. Buat aku, setiap proses adalah kesempatan untuk berkembang dan menciptakan sesuatu yang berarti.</p>
         </div>
       </section>
 
-        <section id="education">
-            <div class="container">
-            <h2>EDUCATION</h2>
-            <p>S1 Teknik Informatika Universitas Pasundan</p>
-            </div>
-        </section>
+       <section id="education">
+    <h2>EDUCATION</h2>
+
+    <div class="education-info">
+        <div class="education-header">
+            <h3>Universitas Pasundan</h3>
+            <span>2026 – Present</span>
+        </div>
+        <p>S1 Teknik Informatika</p>
+    </div>
+</section>
 
       <section id="skills">
     <div class="container">
@@ -107,28 +115,28 @@
         <div class="certificates-grid">
 
             <div class="certificate-card">
-                <img src="img/SertifikatOlimpiade.jpg" alt="Sertifikat Olimpiade Biologi">
+                <img src="img/sertifikatolimpiade.jpg" alt="Sertifikat Olimpiade Biologi">
                 <h3>Olimpiade Biologi</h3>
                 <p>Perunggu</p>
             </div>
 
             <div class="certificate-card">
-                <img src="img/SertifikatFlowchart.jpeg" alt="Sertifikat Proyek Flowchart">
+                <img src="img/sertifikatflowchart.jpeg" alt="Sertifikat Proyek Flowchart">
                 <h3>Flowchart Project</h3>
             </div>
 
             <div class="certificate-card">
-                <img src="img/SertifikatMarchingBand.jpg" alt="Sertifikat Penghargaan Marching Band">
+                <img src="img/sertifikatmarchingband.jpg" alt="Sertifikat Penghargaan Marching Band">
                 <h3>Marching Band</h3>
             </div>
 
             <div class="certificate-card">
-                <img src="img/SertifikatJasmaniMiliter.jpg" alt="Sertifikat Pendidikan Jasmani Militer">
+                <img src="img/sertifikatjasmanimiliter.jpg" alt="Sertifikat Pendidikan Jasmani Militer">
                 <h3>Military Physical Education</h3>
             </div>
 
             <div class="certificate-card">
-                <img src="img/SertifikatPaduanSuara.jpeg" alt="Sertifikat Paduan Suara">
+                <img src="img/sertifikatpaduansuara.jpeg" alt="Sertifikat Paduan Suara">
                 <h3>Choir</h3>
             </div>
 
@@ -144,38 +152,32 @@
         <div class="projects-grid">
 
             <article class="project-card">
-                <a href="#project1-preview" class="project-preview">
-                    <img src="img/Project1.jpg" alt="PARTYNEXTDOOR Artist Profile Website">
-                </a>
+                    <img src="img/project1.jpg" alt="PARTYNEXTDOOR Artist Profile Website">
 
                 <div class="project-info">
                     <h3>PARTYNEXTDOOR Artist Profile</h3>
                     <p>A music artist profile website featuring albums and music platforms.</p>
-                    <a href="#project1-preview">View Full Project</a>
+                    <a href="https://nnaaadin.github.io/itw2026_263040001/wpubelajarweb/wpubelajarweb/12-studi-kasus-2/" target="_blank" rel="noopener noreferrer">View Full Project</a>
                 </div>
             </article>
 
             <article class="project-card">
-                <a href="#project2-preview" class="project-preview">
-                    <img src="img/Project2.png" alt="CSS Grid Real-World Examples">
-                </a>
+                    <img src="img/project2.png" alt="CSS Grid Real-World Examples">
 
                 <div class="project-info">
                     <h3>CSS Grid Layout</h3>
                     <p>Practical implementation of CSS Grid for page layouts and responsive cards.</p>
-                    <a href="#project2-preview">View Full Project</a>
+                    <a href="https://nnaaadin.github.io/itw2026_263040001/wpubelajarweb/wpubelajarweb/14-advance-layouting/coba-grid3.html" target="_blank" rel="noopener noreferrer">View Full Project</a>
                 </div>
             </article>
 
             <article class="project-card">
-                <a href="#project3-preview" class="project-preview">
-                    <img src="img/Project3.png" alt="Flexbox Real-World Examples">
-                </a>
+                    <img src="img/project3.png" alt="Flexbox Real-World Examples">
 
                 <div class="project-info">
                     <h3>Flexbox Layout</h3>
                     <p>Practical implementation of Flexbox for navigation and element alignment.</p>
-                    <a href="#project3-preview">View Full Project</a>
+                    <a href="https://nnaaadin.github.io/itw2026_263040001/wpubelajarweb/wpubelajarweb/14-advance-layouting/coba-flexbox3.html" target="_blank" rel="noopener noreferrer">View Full Project</a>
                 </div>
             </article>
         </div>
@@ -209,32 +211,10 @@
 </div>
 </main>
 
-<!-- PROJECT PREVIEW -->
-<div id="project1-preview" class="project-preview-overlay">
-    <a href="#projects" class="preview-close">×</a>
-    <div class="preview-content">
-        <img src="img/project1full.jpg" alt="Full screenshot Project 1">
-    </div>
-</div>
-
-<div id="project2-preview" class="project-preview-overlay">
-    <a href="#projects" class="preview-close">×</a>
-    <div class="preview-content">
-        <img src="img/project2full.jpg" alt="Full screenshot Project 2">
-    </div>
-</div>
-
-<div id="project3-preview" class="project-preview-overlay">
-    <a href="#projects" class="preview-close">×</a>
-    <div class="preview-content">
-        <img src="img/project3full.jpg" alt="Full screenshot Project 3">
-    </div>
-</div>
-
 <footer>
     <div class="container">
-        <p>Nadin's Portfolio</p>
-        <p>&copy; 2026 Nadin. All rights reserved.</p>
+        <p>Designed & built with curiosity.</p>
+      <p>&copy; 2026 Nadin's Portfolio. All rights reserved.</p>    
     </div>
 </footer>
 
